@@ -11,35 +11,8 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 
-import restorationImg from "@/assets/services/restoration.jpg";
-import paintingImg from "@/assets/services/painting.jpg";
-import concreteImg from "@/assets/services/concrete.jpg";
-import drywallImg from "@/assets/services/drywall.jpg";
-import flooringImg from "@/assets/services/flooring.jpg";
-import renovationsImg from "@/assets/services/renovations.jpg";
-import demolitionImg from "@/assets/services/demolition.jpg";
-import carpentryImg from "@/assets/services/carpentry.jpg";
-import doorsWindowsImg from "@/assets/services/doors-windows.jpg";
-import sidingImg from "@/assets/services/siding.jpg";
-import decksImg from "@/assets/services/decks.jpg";
-import cleaningImg from "@/assets/services/cleaning.jpg";
-import snowRemovalImg from "@/assets/services/snow-removal.jpg";
-
-const serviceImages: Record<string, string> = {
-  restoration: restorationImg,
-  painting: paintingImg,
-  concrete: concreteImg,
-  drywall: drywallImg,
-  flooring: flooringImg,
-  renovations: renovationsImg,
-  demolition: demolitionImg,
-  carpentry: carpentryImg,
-  "doors-windows": doorsWindowsImg,
-  siding: sidingImg,
-  "decks-fences": decksImg,
-  cleaning: cleaningImg,
-  "snow-removal": snowRemovalImg,
-};
+import { ServiceGallery } from "@/components/services/ServiceGallery";
+import { serviceGalleries, servicePrimaryPhotos } from "@/data/servicePhotos";
 
 interface ServiceData {
   title: string;
@@ -311,7 +284,7 @@ export default function ServicePage() {
 
       <section className="relative overflow-hidden">
         <div className="absolute inset-0" aria-hidden="true">
-          <img src={serviceImages[slug]} alt="" className="h-full w-full object-cover" />
+          <img src={servicePrimaryPhotos[slug]} alt="" className="h-full w-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-foreground/95 via-foreground/80 to-foreground/45" />
         </div>
         <div className="container-custom relative z-10 py-14 sm:py-16 md:py-24">
@@ -344,6 +317,8 @@ export default function ServicePage() {
           <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] xl:gap-12">
             <div className="min-w-0">
               <p className="max-w-3xl text-base leading-relaxed text-body sm:text-lg">{service.detail}</p>
+
+              <ServiceGallery serviceTitle={service.title} photos={serviceGalleries[slug]} />
 
               <div className="mt-10">
                 <h2 className="font-heading text-2xl font-bold sm:text-3xl">{service.title} in Calgary: What&apos;s Included</h2>

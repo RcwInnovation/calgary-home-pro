@@ -32,19 +32,7 @@ import { EstimateForm } from "@/components/forms/EstimateForm";
 import heroBg from "@/assets/hero/slide-renovation.jpg";
 import heroCleaning from "@/assets/hero/slide-cleaning.jpg";
 import heroSnow from "@/assets/hero/slide-snow.jpg";
-import restorationImg from "@/assets/services/restoration.jpg";
-import paintingImg from "@/assets/services/painting.jpg";
-import concreteImg from "@/assets/services/concrete.jpg";
-import drywallImg from "@/assets/services/drywall.jpg";
-import flooringImg from "@/assets/services/flooring.jpg";
-import renovationsImg from "@/assets/services/renovations.jpg";
-import demolitionImg from "@/assets/services/demolition.jpg";
-import carpentryImg from "@/assets/services/carpentry.jpg";
-import doorsWindowsImg from "@/assets/services/doors-windows.jpg";
-import sidingImg from "@/assets/services/siding.jpg";
-import decksImg from "@/assets/services/decks.jpg";
-import cleaningImg from "@/assets/services/cleaning.jpg";
-import snowRemovalImg from "@/assets/services/snow-removal.jpg";
+import { servicePrimaryPhotos } from "@/data/servicePhotos";
 
 import kitchenProject from "@/assets/projects/kitchen-renovation.jpg";
 import livingRoomProject from "@/assets/projects/living-room-painting.jpg";
@@ -84,19 +72,19 @@ const recentProjects = [
 ];
 
 const services = [
-  { name: "Restoration Services", icon: Construction, image: restorationImg, href: "/services/restoration", description: "Water, fire and property damage repairs." },
-  { name: "Painting", icon: Paintbrush, image: paintingImg, href: "/services/painting", description: "Flawless interior and exterior finishes." },
-  { name: "Concrete Services", icon: SquareStack, image: concreteImg, href: "/services/concrete", description: "Driveways, patios, walkways and repairs." },
-  { name: "Drywall & Taping", icon: Layers, image: drywallImg, href: "/services/drywall", description: "Smooth installation, repairs and finishing." },
-  { name: "Flooring Installation", icon: Ruler, image: flooringImg, href: "/services/flooring", description: "Hardwood, laminate, vinyl, tile and carpet." },
-  { name: "Renovations", icon: Home, image: renovationsImg, href: "/services/renovations", description: "Kitchen, bathroom and whole-home transformations." },
-  { name: "Light Demolition", icon: Truck, image: demolitionImg, href: "/services/demolition", description: "Safe, clean preparation for your next project." },
-  { name: "Finish Carpentry", icon: Hammer, image: carpentryImg, href: "/services/carpentry", description: "Detailed trim, built-ins and custom woodwork." },
-  { name: "Doors & Windows", icon: DoorOpen, image: doorsWindowsImg, href: "/services/doors-windows", description: "Secure, efficient and professional installation." },
-  { name: "Siding & Exterior", icon: Wrench, image: sidingImg, href: "/services/siding", description: "Weather-resistant exterior upgrades and repairs." },
-  { name: "Decks & Fences", icon: Fence, image: decksImg, href: "/services/decks-fences", description: "Outdoor spaces built for Calgary living." },
-  { name: "Cleaning Services", icon: Sparkles, image: cleaningImg, href: "/services/cleaning", description: "Professional residential and commercial cleaning." },
-  { name: "Snow Removal", icon: Snowflake, image: snowRemovalImg, href: "/services/snow-removal", description: "Clear driveways, walkways and entrances all winter." },
+  { name: "Restoration Services", icon: Construction, image: servicePrimaryPhotos.restoration, href: "/services/restoration", description: "Water, fire and property damage repairs." },
+  { name: "Painting", icon: Paintbrush, image: servicePrimaryPhotos.painting, href: "/services/painting", description: "Flawless interior and exterior finishes." },
+  { name: "Concrete Services", icon: SquareStack, image: servicePrimaryPhotos.concrete, href: "/services/concrete", description: "Driveways, patios, walkways and repairs." },
+  { name: "Drywall & Taping", icon: Layers, image: servicePrimaryPhotos.drywall, href: "/services/drywall", description: "Smooth installation, repairs and finishing." },
+  { name: "Flooring Installation", icon: Ruler, image: servicePrimaryPhotos.flooring, href: "/services/flooring", description: "Hardwood, laminate, vinyl, tile and carpet." },
+  { name: "Renovations", icon: Home, image: servicePrimaryPhotos.renovations, href: "/services/renovations", description: "Kitchen, bathroom and whole-home transformations." },
+  { name: "Light Demolition", icon: Truck, image: servicePrimaryPhotos.demolition, href: "/services/demolition", description: "Safe, clean preparation for your next project." },
+  { name: "Finish Carpentry", icon: Hammer, image: servicePrimaryPhotos.carpentry, href: "/services/carpentry", description: "Detailed trim, built-ins and custom woodwork." },
+  { name: "Doors & Windows", icon: DoorOpen, image: servicePrimaryPhotos["doors-windows"], href: "/services/doors-windows", description: "Secure, efficient and professional installation." },
+  { name: "Siding & Exterior", icon: Wrench, image: servicePrimaryPhotos.siding, href: "/services/siding", description: "Weather-resistant exterior upgrades and repairs." },
+  { name: "Decks & Fences", icon: Fence, image: servicePrimaryPhotos["decks-fences"], href: "/services/decks-fences", description: "Outdoor spaces built for Calgary living." },
+  { name: "Cleaning Services", icon: Sparkles, image: servicePrimaryPhotos.cleaning, href: "/services/cleaning", description: "Professional residential and commercial cleaning." },
+  { name: "Snow Removal", icon: Snowflake, image: servicePrimaryPhotos["snow-removal"], href: "/services/snow-removal", description: "Clear driveways, walkways and entrances all winter." },
 ];
 
 const whyChooseUs = [

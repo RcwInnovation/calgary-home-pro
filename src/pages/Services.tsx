@@ -5,34 +5,22 @@ import { Layout } from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-import paintingImg from "@/assets/services/painting.jpg";
-import concreteImg from "@/assets/services/concrete.jpg";
-import drywallImg from "@/assets/services/drywall.jpg";
-import flooringImg from "@/assets/services/flooring.jpg";
-import renovationsImg from "@/assets/services/renovations.jpg";
-import restorationImg from "@/assets/services/restoration.jpg";
-import demolitionImg from "@/assets/services/demolition.jpg";
-import carpentryImg from "@/assets/services/carpentry.jpg";
-import doorsWindowsImg from "@/assets/services/doors-windows.jpg";
-import sidingImg from "@/assets/services/siding.jpg";
-import decksImg from "@/assets/services/decks.jpg";
-import cleaningImg from "@/assets/services/cleaning.jpg";
-import snowRemovalImg from "@/assets/services/snow-removal.jpg";
+import { servicePrimaryPhotos } from "@/data/servicePhotos";
 
 const services = [
-  { name: "Restoration Services", image: restorationImg, href: "/services/restoration", description: "Water, fire and property-damage repairs." },
-  { name: "Painting (Interior & Exterior)", image: paintingImg, href: "/services/painting", description: "Clean finishes for interiors and exteriors." },
-  { name: "Concrete Services", image: concreteImg, href: "/services/concrete", description: "Driveways, patios, walkways and repairs." },
-  { name: "Drywall & Taping", image: drywallImg, href: "/services/drywall", description: "Installation, repairs and smooth finishing." },
-  { name: "Flooring Installation", image: flooringImg, href: "/services/flooring", description: "Hardwood, laminate, vinyl, tile and carpet." },
-  { name: "Renovations & Remodeling", image: renovationsImg, href: "/services/renovations", description: "Kitchens, bathrooms, basements and more." },
-  { name: "Light Demolition", image: demolitionImg, href: "/services/demolition", description: "Controlled removal and site preparation." },
-  { name: "Finish Carpentry", image: carpentryImg, href: "/services/carpentry", description: "Trim, built-ins and custom woodwork." },
-  { name: "Doors & Windows Installation", image: doorsWindowsImg, href: "/services/doors-windows", description: "Fitting, replacement, sealing and hardware." },
-  { name: "Siding & Exterior Work", image: sidingImg, href: "/services/siding", description: "Siding, fascia, soffit and exterior repairs." },
-  { name: "Decks & Fences", image: decksImg, href: "/services/decks-fences", description: "Outdoor construction, repairs and privacy." },
-  { name: "Cleaning Services", image: cleaningImg, href: "/services/cleaning", description: "Homes, offices, moves and post-construction." },
-  { name: "Snow Removal", image: snowRemovalImg, href: "/services/snow-removal", description: "Driveways, walkways and entrances in winter." },
+  { name: "Restoration Services", image: servicePrimaryPhotos.restoration, href: "/services/restoration", description: "Water, fire and property-damage repairs." },
+  { name: "Painting (Interior & Exterior)", image: servicePrimaryPhotos.painting, href: "/services/painting", description: "Clean finishes for interiors and exteriors." },
+  { name: "Concrete Services", image: servicePrimaryPhotos.concrete, href: "/services/concrete", description: "Driveways, patios, walkways and repairs." },
+  { name: "Drywall & Taping", image: servicePrimaryPhotos.drywall, href: "/services/drywall", description: "Installation, repairs and smooth finishing." },
+  { name: "Flooring Installation", image: servicePrimaryPhotos.flooring, href: "/services/flooring", description: "Hardwood, laminate, vinyl, tile and carpet." },
+  { name: "Renovations & Remodeling", image: servicePrimaryPhotos.renovations, href: "/services/renovations", description: "Kitchens, bathrooms, basements and more." },
+  { name: "Light Demolition", image: servicePrimaryPhotos.demolition, href: "/services/demolition", description: "Controlled removal and site preparation." },
+  { name: "Finish Carpentry", image: servicePrimaryPhotos.carpentry, href: "/services/carpentry", description: "Trim, built-ins and custom woodwork." },
+  { name: "Doors & Windows Installation", image: servicePrimaryPhotos["doors-windows"], href: "/services/doors-windows", description: "Fitting, replacement, sealing and hardware." },
+  { name: "Siding & Exterior Work", image: servicePrimaryPhotos.siding, href: "/services/siding", description: "Siding, fascia, soffit and exterior repairs." },
+  { name: "Decks & Fences", image: servicePrimaryPhotos["decks-fences"], href: "/services/decks-fences", description: "Outdoor construction, repairs and privacy." },
+  { name: "Cleaning Services", image: servicePrimaryPhotos.cleaning, href: "/services/cleaning", description: "Homes, offices, moves and post-construction." },
+  { name: "Snow Removal", image: servicePrimaryPhotos["snow-removal"], href: "/services/snow-removal", description: "Driveways, walkways and entrances in winter." },
 ];
 
 const generalFaqs = [

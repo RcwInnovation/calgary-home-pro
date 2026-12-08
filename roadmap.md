@@ -10,3 +10,5 @@
 - [x] Improve service-specific headings, metadata, and strategic FAQ content.
 - [x] Shorten long page copy and improve mobile scanning and navigation.
 - [x] Verify branding, FAQs, forms, and responsive layouts on mobile and desktop.
+- [x] Replace generated service images with real photography and add three-photo galleries.
+- [x] Verify service galleries, image loading, and mobile layouts.
